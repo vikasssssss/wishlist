@@ -152,14 +152,6 @@
         "reserved": false
     },
     {
-        "title": "клавиатура",
-        "description": "хочу механику, вроде неплохая, самые классные клавы к сожалению светлые",
-        "price": "5000",
-        "link": "https://ozon.ru/t/qtSRRBs",
-        "photo": "/static/images/9778472160_20261012185716.png",
-        "reserved": false
-    },
-    {
         "title": "брелок",
         "description": "брелки монстер, оч хочу",
         "price": "100",
@@ -237,6 +229,46 @@
         "price": "250",
         "link": "https://ozon.ru/t/cFwBqEw",
         "photo": "/static/images/studak.png",
+        "reserved": false
+    },
+    {
+        "title": "подвеска",
+        "description": "я люблю Текну, а энчантикс ваще ультра хайп",
+        "price": "3000",
+        "link": "https://ozon.ru/t/Mnznlt7",
+        "photo": "/static/images/tecna.png",
+        "reserved": false
+    },
+    {
+        "title": "закладки",
+        "description": "закладки с Текной",
+        "price": "300",
+        "link": "https://ozon.ru/t/1f9fIH4",
+        "photo": "/static/images/tekna_book.png",
+        "reserved": false
+    },
+    {
+        "title": "браслет",
+        "description": "браслет с Текной",
+        "price": "700",
+        "link": "https://ozon.ru/t/wElEZrz",
+        "photo": "/static/images/tecna_heand.png",
+        "reserved": false
+    },
+    {
+        "title": "кружка",
+        "description": "кружка с Текной",
+        "price": "700",
+        "link": "https://ozon.ru/t/4KqKioc",
+        "photo": "/static/images/tecna_cup.png",
+        "reserved": false
+    },
+    {
+        "title": "шкатулка",
+        "description": "шкатулка для украшений",
+        "price": "430",
+        "link": "https://ozon.ru/t/3QKQXfP",
+        "photo": "/static/images/rock.png",
         "reserved": false
     }
     
