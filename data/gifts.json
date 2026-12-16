@@ -1,0 +1,274 @@
+[
+  {
+    "title": "Худак Пиво Вместо Пар",
+    "description": "буду в нем на пары ходить, а так крутая группа ваще то, размел L или размер Xl если будет",
+    "price": "5000",
+    "link": "https://yamakasiwear.ru/products/hudi-pivo-vmesto-100409",
+    "photo": "static/images/pivo.jpg",
+    "reserved": false
+  },
+  {
+    "title": "Серьга зуб",
+    "description": "ОЧЕНЬ ХОЧУ ЗУБ В УХО",
+    "price": "400",
+    "link": "https://www.wildberries.ru/catalog/236363553/detail.aspx",
+    "photo": "static/images/1_20261012143229.jpg",
+    "reserved": false
+  },
+  {
+    "title": "Монстр))))",
+    "description": "МонстрМонстрМонстрМонстрМонстрМонстр",
+    "price": "1400+-",
+    "link": "https://www.wildberries.ru/catalog/1221795419/detail.aspx?targetUrl=SN",
+    "photo": "static/images/1_20261012144839.jpg",
+    "reserved": false
+  },
+  {
+    "title": "коврик для мыши",
+    "description": "мне нравится Сал, большой коврик будет удобен для моего стола",
+    "price": "1400",
+    "link": "https://ozon.ru/t/9oMo9Tz",
+    "photo": "static/images/sally.jpg",
+    "reserved": false
+  },
+  {
+    "title": "Румынские мифы",
+    "description": "мне интересно узнать о мифах о вампирах, они одни из моих любимых сверхъестественных тварей",
+    "price": "730",
+    "link": "https://ozon.ru/t/a8NzTVA",
+    "photo": "static/images/book.jpg",
+    "reserved": false
+  },
+  {
+    "title": "Rick And Morty Plush",
+    "description": "я люблю этот мультик, плюшевый Рик очень милый",
+    "price": "920",
+    "link": "https://www.ozon.ru/product/rick-and-morty-plush-tovary-i-kukly-v-stile-anime-5454357249/?at=1jWo1OuQ_pY4rDo4_v2MGz5DSrllK-ub&sh=J5qkV25Ekw",
+    "photo": "static/images/rick.jpg",
+    "reserved": false
+  },
+  {
+    "title": "браслет",
+    "description": "это хайп",
+    "price": "150",
+    "link": "https://ozon.ru/t/wE4ffKQ",
+    "photo": "static/images/hand.jpg",
+    "reserved": false
+  },
+  {
+    "title": "стикеры",
+    "description": "это медецинский хайп",
+    "price": "300",
+    "link": "https://ozon.ru/t/dwD11se",
+    "photo": "static/images/pic.jpg",
+    "reserved": false
+  },
+  {
+    "title": "кольцо часы",
+    "description": "это часовой хайп(подсмотрела у подруги)",
+    "price": "500",
+    "link": "https://ozon.ru/t/5DIquWJ",
+    "photo": "static/images/clock.jpg",
+    "reserved": false
+  },
+  {
+    "title": "кольцо мышь",
+    "description": "это ультра хайп и стиль, я люблю мышей",
+    "price": "200",
+    "link": "https://ozon.ru/t/zL0ytph",
+    "photo": "static/images/bat.jpg",
+    "reserved": false
+  },
+  {
+    "title": "книга Готика",
+    "description": "мне нравиться изучать готическую историю, и архитектуру и субкультуру и моду",
+    "price": "—",
+    "link": "https://nlobooks.ru/books/biblioteka_zhurnala_teoriya_mody/6225/",
+    "photo": "static/images/gothic.jpg",
+    "reserved": false
+  },
+  {
+    "title": "детективное судоку",
+    "description": "я люблю судоку, а такая форма очень интересна",
+    "price": "300",
+    "link": "https://www.wildberries.ru/catalog/965874772/detail.aspx?size=1447996314",
+    "photo": "static/images/sudoku.jpg",
+    "reserved": false
+  },
+  {
+    "title": "футболка мотылёк",
+    "description": "я люблю мотыльков, очень сильно, размер XL - XXL, люблю оч большие",
+    "price": "1700",
+    "link": "https://www.wildberries.ru/catalog/405862416/detail.aspx?size=584163495",
+    "photo": "static/images/tshirt.jpg",
+    "reserved": false
+  },
+  {
+    "title": "фигурка Салли + Ларри",
+    "description": "я (не)фанатка Салли Фейс и хотела бы себе еще одну фигурку",
+    "price": "500",
+    "link": "https://www.wildberries.ru/catalog/243301916/detail.aspx?size=381851816",
+    "photo": "static/images/sal.jpg",
+    "reserved": false
+  },
+  {
+    "title": "египетская книга мертвых",
+    "description": "хочу и че",
+    "price": "300",
+    "link": "https://www.wildberries.ru/catalog/8655770/detail.aspx?size=29205101",
+    "photo": "static/images/egipt.jpg",
+    "reserved": false
+  },
+  {
+    "title": "кольцо череп",
+    "description": "люблю кольца, а кольца с черепами хайп",
+    "price": "530",
+    "link": "https://www.wildberries.ru/catalog/10322506/detail.aspx?size=33494329",
+    "photo": "static/images/ring.jpg",
+    "reserved": false
+  },
+  {
+    "title": "книга Лавкрафта",
+    "description": "у него очень интересные книги, я искренне люблю этого писателя",
+    "price": "250",
+    "link": "https://www.wildberries.ru/catalog/92447902/detail.aspx?size=148406841",
+    "photo": "static/images/laf.jpg",
+    "reserved": false
+  },
+  {
+    "title": "история искусств",
+    "description": "люблю",
+    "price": "900",
+    "link": "https://www.wildberries.ru/catalog/6947539/detail.aspx?size=24184381",
+    "photo": "static/images/iskys.jpg",
+    "reserved": false
+  },
+  {
+    "title": "постер НЛО",
+    "description": "я рептилоид, нло мои кенты, а вы не знали",
+    "price": "250",
+    "link": "https://www.wildberries.ru/catalog/239471939/detail.aspx?size=376591081",
+    "photo": "static/images/4_20261012171321.jpg",
+    "reserved": false
+  },
+  {
+    "title": "брелок",
+    "description": "брелки монстер, оч хочу",
+    "price": "100",
+    "link": "https://ozon.ru/t/wECQ5Ms",
+    "photo": "static/images/monster.png",
+    "reserved": false
+  },
+  {
+    "title": "планеты",
+    "description": "минералы ввиде солнечной системы",
+    "price": "700",
+    "link": "https://ozon.ru/t/gmNV7Ye",
+    "photo": "static/images/planet.png",
+    "reserved": false
+  },
+  {
+    "title": "плюшевая игрушка",
+    "description": "это прикольно выглядит, я хочу его",
+    "price": "350",
+    "link": "https://ozon.ru/t/5D0TGXW",
+    "photo": "static/images/monster_plush.png",
+    "reserved": false
+  },
+  {
+    "title": "набор минералов",
+    "description": "я люблю минералы, хочу это в коллекцию",
+    "price": "300",
+    "link": "https://ozon.ru/t/dwL3Cfp",
+    "photo": "static/images/mineral.png",
+    "reserved": false
+  },
+  {
+    "title": "набор минералов 2",
+    "description": "треугольный набор минералов",
+    "price": "200",
+    "link": "https://ozon.ru/t/3Qqrr2q",
+    "photo": "static/images/triangle.png",
+    "reserved": false
+  },
+  {
+    "title": "книга",
+    "description": "это очень необычная книжка, картинки безумно красивые",
+    "price": "1200",
+    "link": "https://ozon.ru/t/BShAKe9",
+    "photo": "static/images/vampire.png",
+    "reserved": false
+  },
+  {
+    "title": "постер",
+    "description": "хочу постер по сериалу",
+    "price": "200",
+    "link": "https://ozon.ru/t/wErohIS",
+    "photo": "static/images/cognito.png",
+    "reserved": false
+  },
+  {
+    "title": "футболка",
+    "description": "размер XL",
+    "price": "600",
+    "link": "https://ozon.ru/t/pHFTUmR",
+    "photo": "static/images/tshirt_regan.png",
+    "reserved": false
+  },
+  {
+    "title": "обложка на паспорт",
+    "description": "мне нравиться Алиса и мне нужна новая обложка",
+    "price": "250",
+    "link": "https://ozon.ru/t/ye5toxe",
+    "photo": "static/images/pasport.png",
+    "reserved": false
+  },
+  {
+    "title": "обложка на студенческий",
+    "description": "...нужна обложка",
+    "price": "250",
+    "link": "https://ozon.ru/t/cFwBqEw",
+    "photo": "static/images/studak.png",
+    "reserved": false
+  },
+  {
+    "title": "подвеска",
+    "description": "я люблю Текну, а энчантикс ваще ультра хайп",
+    "price": "3000",
+    "link": "https://ozon.ru/t/Mnznlt7",
+    "photo": "static/images/tecna.png",
+    "reserved": false
+  },
+  {
+    "title": "закладки",
+    "description": "закладки с Текной",
+    "price": "300",
+    "link": "https://ozon.ru/t/1f9fIH4",
+    "photo": "static/images/tekna_book.png",
+    "reserved": false
+  },
+  {
+    "title": "браслет",
+    "description": "браслет с Текной",
+    "price": "700",
+    "link": "https://ozon.ru/t/wElEZrz",
+    "photo": "static/images/tecna_heand.png",
+    "reserved": false
+  },
+  {
+    "title": "кружка",
+    "description": "кружка с Текной",
+    "price": "700",
+    "link": "https://ozon.ru/t/4KqKioc",
+    "photo": "static/images/tecna_cup.png",
+    "reserved": false
+  },
+  {
+    "title": "шкатулка",
+    "description": "шкатулка для украшений",
+    "price": "430",
+    "link": "https://ozon.ru/t/3QKQXfP",
+    "photo": "static/images/rock.png",
+    "reserved": false
+  }
+]
