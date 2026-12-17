@@ -7,14 +7,7 @@
     "photo": "static/images/pivo.jpg",
     "reserved": false
   },
-  {
-    "title": "Серьга зуб",
-    "description": "ОЧЕНЬ ХОЧУ ЗУБ В УХО",
-    "price": "400",
-    "link": "https://www.wildberries.ru/catalog/236363553/detail.aspx",
-    "photo": "static/images/1_20261012143229.jpg",
-    "reserved": false
-  },
+  
   {
     "title": "Монстр))))",
     "description": "МонстрМонстрМонстрМонстрМонстрМонстр",
